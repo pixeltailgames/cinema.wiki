@@ -1,3 +1,3 @@
 Welcome to the Cinema wiki!
 
-[CVars](https://github.com/pixeltailgames/cinema/wiki/CVars) - list of console variables useful for server owners.
+[Console Commands & Variables](https://github.com/pixeltailgames/cinema/wiki/Console-Commands-&-Variables) - list of console variables useful for server owners.
