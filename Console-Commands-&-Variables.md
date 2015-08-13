@@ -4,7 +4,7 @@ Below are the available variables able to be configured on a Cinema gamemode ser
 
 | Variable   | Default    | Description |
 |:-----------|:----------:|:------------|
-| cinema_url      | "http://pixeltailgames.github.io/cinema/" | Web URL loaded as the default theater screen. |
+| cinema_url      | "[url](http://pixeltailgames.github.io/cinema/)" | Web URL loaded as the default theater screen. |
 | cinema_skip_ratio | 0.66 | Ratio of players, between 0-1, required to voteskip a video. |
 | cinema_queue_mode | 1 | 1 = Videos may be voted up or down<br>2 = Videos are played in the order they're requested |
 | cinema_allow_url | 0 | Allow any arbitrary URL to be set in private theaters, including plain HTML. See documentation on `cinema_video_request` for requesting a URL. |
